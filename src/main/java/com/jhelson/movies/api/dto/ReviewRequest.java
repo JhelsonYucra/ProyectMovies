@@ -1,0 +1,16 @@
+package com.jhelson.movies.api.dto;
+
+import jakarta.validation.constraints.*;
+
+public class ReviewRequest {
+    @Min(1) @Max(5)
+    private int rating;
+
+    @Size(max = 2000)
+    private String comment;
+
+    public int getRating() { return rating; }
+    public void setRating(int rating) { this.rating = rating; }
+    public String getComment() { return comment; }
+    public void setComment(String comment) { this.comment = comment; }
+}
